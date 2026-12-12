@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Ration Desk
 
 <!-- Fill this in at the end. Keep it short. -->
@@ -31,3 +32,6 @@ npm test
 
 ## Made by
 Your name, roll no. SMIT BootCamp 8.0
+=======
+# Ration-Desk
+>>>>>>> c6084ad64f2c4dbbcecdf9f290e76ad7f845dc31
