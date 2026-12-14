@@ -4,4 +4,53 @@ body {
   margin: 24px auto;
   padding: 0 16px;
   color: #1c2430;
+  background: #f7f8fb;
+}
+
+.subtitle {
+  margin-top: -8px;
+  color: #526071;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #dbe3ee;
+  border-radius: 10px;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+.form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 14px 16px;
+  align-items: end;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+}
+
+.field input,
+.field select {
+  padding: 10px 12px;
+  border: 1px solid #b9c6d8;
+  border-radius: 6px;
+  font-size: 14px;
+  background: #fff;
+}
+
+.button {
+  padding: 10px 14px;
+  border: 0;
+  border-radius: 6px;
+  background: #1f6a45;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  min-height: 42px;
 }
