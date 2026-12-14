@@ -5,7 +5,7 @@
 > Each task takes 30 minutes or less. Write tests before code. Tick [x] only when the check passes.
 
 - [ ] 1 (R9): Write failing tests for `maskCnic` criteria R9-a and R9-b in `tests/families.test.ts` | Files: `tests/families.test.ts`, `specs/01-families/spec.md` | Done when: R9-a/R9-b tests exist with exact IDs and fail before implementation.
-- [ ] 2 (R9): Implement `maskCnic` to return the masked CNIC format | Files: `lib/ration-desk.ts` | Done when: R9-a and R9-b tests pass and full CNIC is not returned by `maskCnic`.
+- [x] 2 (R9): Implement `maskCnic` to return the masked CNIC format | Files: `lib/ration-desk.ts` | Done when: R9-a and R9-b tests pass and full CNIC is not returned by `maskCnic`.
 - [ ] 3 (R1, R10): Write failing tests for R1-a, R1-b, R1-c (name required, trim/blank handling) including clear name-field error and no-save checks | Files: `tests/families.test.ts` | Done when: R1 tests exist with exact IDs and fail for the expected validation behavior.
 - [ ] 4 (R2, R10): Write failing tests for R2-a, R2-b, R2-c (CNIC format) including clear CNIC-field error and no-save checks | Files: `tests/families.test.ts` | Done when: R2 tests exist with exact IDs and fail for invalid/valid CNIC cases.
 - [ ] 5 (R3, R10): Write failing tests for R3-a, R3-b, R3-c, R3-d (phone starts with 03, length 10/11/12) including clear phone-field error and no-save checks | Files: `tests/families.test.ts` | Done when: R3 tests exist with exact IDs and fail for invalid/valid phone cases.
