@@ -1,9 +1,21 @@
-# Tasks: (feature name)
+# Tasks: Families
 
-- Plan: specs/(folder)/plan.md
+- Plan: specs/01-families/plan.md
 
 > Each task takes 30 minutes or less. Write tests before code. Tick [x] only when the check passes.
 
-- [ ] 1 (R_): ... | Files: ... | Done when: ...
-- [ ] 2 (R_): ... | Files: ... | Done when: ...
-- [ ] Last: run `npm test` and `npm run build`, set the spec status to Done | Done when: both are green
+- [ ] 1 (R9): Write failing tests for `maskCnic` criteria R9-a and R9-b in `tests/families.test.ts` | Files: `tests/families.test.ts`, `specs/01-families/spec.md` | Done when: R9-a/R9-b tests exist with exact IDs and fail before implementation.
+- [ ] 2 (R9): Implement `maskCnic` to return the masked CNIC format | Files: `lib/ration-desk.ts` | Done when: R9-a and R9-b tests pass and full CNIC is not returned by `maskCnic`.
+- [ ] 3 (R1, R10): Write failing tests for R1-a, R1-b, R1-c (name required, trim/blank handling) including clear name-field error and no-save checks | Files: `tests/families.test.ts` | Done when: R1 tests exist with exact IDs and fail for the expected validation behavior.
+- [ ] 4 (R2, R10): Write failing tests for R2-a, R2-b, R2-c (CNIC format) including clear CNIC-field error and no-save checks | Files: `tests/families.test.ts` | Done when: R2 tests exist with exact IDs and fail for invalid/valid CNIC cases.
+- [ ] 5 (R3, R10): Write failing tests for R3-a, R3-b, R3-c, R3-d (phone starts with 03, length 10/11/12) including clear phone-field error and no-save checks | Files: `tests/families.test.ts` | Done when: R3 tests exist with exact IDs and fail for invalid/valid phone cases.
+- [ ] 6 (R4, R10): Write failing tests for R4-a, R4-b (allowed area only) including clear area-field error and no-save checks | Files: `tests/families.test.ts` | Done when: R4 tests exist with exact IDs and fail for invalid/valid area cases.
+- [ ] 7 (R5, R10): Write failing tests for R5-a, R5-b, R5-c, R5-d (members limits 0/1/20/21) including clear members-field error and no-save checks | Files: `tests/families.test.ts` | Done when: R5 tests exist with exact IDs and fail for boundary cases.
+- [ ] 8 (R6, R10): Write failing tests for R6-a, R6-b, R6-c (income 0/-1/1) including clear income-field error and no-save checks | Files: `tests/families.test.ts` | Done when: R6 tests exist with exact IDs and fail for boundary cases.
+- [ ] 9 (R7, R10): Write failing tests for R7-a, R7-b, R7-c (duplicate CNIC by numeric identity, different CNIC allowed) including no-save checks | Files: `tests/families.test.ts` | Done when: R7 tests exist with exact IDs and fail for duplicate/unique cases.
+- [ ] 10 (R8): Write failing tests for R8-a to R8-f (eligibility boundaries at/below/above 8000 and 12000 using real numbers) | Files: `tests/families.test.ts` | Done when: R8 tests exist with exact IDs and fail until eligibility logic is implemented.
+- [ ] 11 (R1-R6, R10): Implement `createRationDesk` basic family storage and `registerFamily` validation for name/CNIC/phone/area/members/income with clear field-specific errors and no-save on invalid input | Files: `lib/ration-desk.ts` | Done when: R1-R6 and R10-a/R10-b tests pass for validation/no-save behavior.
+- [ ] 12 (R7, R10): Implement duplicate CNIC detection by numeric identity in `registerFamily` | Files: `lib/ration-desk.ts` | Done when: R7-a, R7-b, and R7-c tests pass and duplicate attempts save nothing.
+- [ ] 13 (R8): Implement eligibility calculation (`income / members`, exact division) and successful save/lookup in `registerFamily` + `getFamily` | Files: `lib/ration-desk.ts` | Done when: R8-a to R8-f tests pass and `getFamily` returns the saved family with correct status.
+- [ ] 14 (R1-R10): Refactor/clean up Feature 1 logic for clarity (small helpers, no behavior change, no UI/storage side effects) | Files: `lib/ration-desk.ts`, `tests/families.test.ts` (only if needed for clarity, not weakening) | Done when: code is readable, contract unchanged, and all Feature 1 tests still pass.
+- [ ] 15 (R1-R10): Run full verification and update spec status after review/merge readiness | Files: `specs/01-families/spec.md` (status update when done), `specs/01-families/tasks.md` | Done when: `npm test` passes, `npm run build` passes, and spec status is set to `Done` only after Feature 1 is complete.
