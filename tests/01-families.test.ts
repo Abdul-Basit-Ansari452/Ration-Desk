@@ -18,7 +18,7 @@ function makeInput(overrides: Partial<FamilyInput> = {}): FamilyInput {
 function expectFieldError(result: { ok: boolean; error?: string }, field: string) {
   expect(result.ok).toBe(false);
   if (!result.ok) {
-    expect(result.error.toLowerCase()).toContain(field.toLowerCase());
+    expect((result.error ?? "").toLowerCase()).toContain(field.toLowerCase());
   }
 }
 
